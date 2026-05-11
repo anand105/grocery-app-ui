@@ -1,0 +1,38 @@
+.auth-container {
+  height: 100vh;
+  background: url("../assets/bg.png") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.auth-box input,
+.auth-box select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background: #0c831f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.auth-box p {
+  margin-top: 10px;
+  color: blue;
+  cursor: pointer;
+}
